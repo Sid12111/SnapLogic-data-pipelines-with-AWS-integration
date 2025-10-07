@@ -1,0 +1,5 @@
+{
+  "pipelineName": "SamplePipeline",
+  "description": "Example SnapLogic ETL pipeline",
+  "snaps": []
+}
